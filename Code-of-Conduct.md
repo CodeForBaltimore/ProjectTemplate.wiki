@@ -1,6 +1,3 @@
-Code for Baltimore Code of Conduct
-=============
-
 #### Derived from Code for America's Code of Conduct
 
 The Code for America community expects that Code for America network activities, events, and digital forums:
